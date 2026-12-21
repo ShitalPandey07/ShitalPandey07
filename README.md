@@ -1,11 +1,6 @@
 <div align="center">
 
-# Hi, I'm Shital Pandey 👋
-
-### Computer Science student · Java & Python developer · Curious builder
-
-I enjoy turning ideas into practical projects—from web apps to test automation.
-I'm currently building my skills through hands-on projects and my final-year work.
+![Black profile banner for Shital Pandey](./assets/profile-banner.svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-ShitalPandey07-181717?style=flat-square&logo=github)](https://github.com/ShitalPandey07)
 
